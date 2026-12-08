@@ -1,0 +1,11 @@
+Practical 02: Print Hello C and understand comments and basic syntax
+
+Aim: To write and execute a simple C program that prints Hello, C! and practise comments, main(), statements and basic syntax.
+
+Functions and concepts used:
+- main(): Program execution starts here.
+- printf(): Prints text to the screen.
+- // and /* ... */: Single-line and multi-line comments.
+- Semicolon: Terminates a statement.
+
+Working: The preprocessor includes stdio.h. Execution begins in main(), printf() displays the message, and return 0 ends the program successfully.

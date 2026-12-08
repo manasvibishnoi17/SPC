@@ -1,0 +1,11 @@
+Practical 04: Input name, age and marks in three subjects
+
+Aim: To accept a student's name, age and marks in three subjects and display the details in a formatted manner.
+
+Functions and concepts used:
+- scanf(): Accepts input.
+- printf(): Displays formatted output.
+- Character array: Stores the name.
+- int and float: Store age and marks.
+
+Working: The program reads the student's details, calculates total marks and average, and prints a formatted student record.

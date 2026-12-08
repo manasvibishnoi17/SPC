@@ -1,0 +1,10 @@
+Practical 14: Generate the Fibonacci series
+
+Aim: To generate and display the Fibonacci series for a specified number of terms.
+
+Functions and concepts used:
+- for loop: Repeats for the requested number of terms.
+- Two previous terms: Generate the next term by addition.
+- long long: Stores larger terms than int.
+
+Working: The series starts with 0 and 1. Each next term is the sum of the previous two terms. The program prints n terms.

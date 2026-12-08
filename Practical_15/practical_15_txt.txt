@@ -1,0 +1,12 @@
+Practical 15: Switch-case: vowel/consonant and positive/negative/zero
+
+Aim: To use switch-case statements to check whether an input alphabet is a vowel or consonant and whether a number is positive, negative or zero.
+
+Functions and concepts used:
+- switch-case: Selects a branch.
+- tolower(): Converts a character to lowercase.
+- isalpha(): Checks whether a character is an alphabetic letter.
+- Conditional operator ?: Classifies the number.
+- break: Exits a switch branch.
+
+Working: The first switch checks the lowercase form of the entered character against the vowels. The second switch receives 1, -1 or 0 according to the number's sign.

@@ -1,0 +1,11 @@
+Practical 22: Student marks using arrays and matrix addition
+
+Aim: To store student marks in an array, calculate total, average, highest and lowest marks, and perform 2D array matrix addition.
+
+Functions and concepts used:
+- One-dimensional array: Stores student marks.
+- Two-dimensional arrays: Store matrices A, B and C.
+- Nested loops: Read and add matrix elements.
+- total, highest and lowest: Track summary values.
+
+Working: The program first reads marks and calculates the required statistics. It then reads two matrices of equal dimensions, adds corresponding elements and displays the result matrix.

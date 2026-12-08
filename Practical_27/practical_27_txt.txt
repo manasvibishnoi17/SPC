@@ -1,0 +1,11 @@
+Practical 27: Add two distances in feet and inches using structures
+
+Aim: To add two distances expressed in feet and inches using structures.
+
+Functions and concepts used:
+- struct Distance: Stores feet and inches together.
+- Structure variables: d1, d2 and sum.
+- Carry conversion: 12 inches = 1 foot.
+- scanf() and printf(): Input and output.
+
+Working: The program adds feet and inches separately. If the total inches are 12 or more, it converts each group of 12 inches into one foot and displays the normalized result.

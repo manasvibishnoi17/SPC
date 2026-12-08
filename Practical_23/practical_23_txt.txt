@@ -1,0 +1,10 @@
+Practical 23: Find all duplicate elements in an integer array
+
+Aim: To find all duplicate values in a given array of integers.
+
+Functions and concepts used:
+- One-dimensional array: Stores input values.
+- Nested for loops: Count occurrences of each value.
+- continue: Skips values already reported.
+
+Working: For each element, the program first checks whether it appeared earlier. If not, it counts its total occurrences in the array. Values occurring more than once are printed once.

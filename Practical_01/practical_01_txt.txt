@@ -1,0 +1,11 @@
+Practical 01: Install C compiler, set up IDE and run Hello World
+
+Aim: To understand the C development environment, compiler/IDE setup, program structure, preprocessing and compilation flow by compiling and running a Hello World program.
+
+Functions and concepts used:
+- main(): Entry point of a C program.
+- printf(): Displays output.
+- #include <stdio.h>: Includes standard input/output declarations.
+- return 0: Indicates successful program termination.
+
+Working: Save the source as a .c file, compile it with GCC (for example: gcc practical_01_code.c -o practical_01), then run the generated executable. The preprocessor handles directives such as #include, the compiler translates the source, and the linker creates the executable.

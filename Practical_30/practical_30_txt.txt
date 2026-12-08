@@ -1,0 +1,13 @@
+Practical 30: Menu-driven string operations
+
+Aim: To write a menu-driven program demonstrating common string functions such as strlen, strcpy, strcat, strcmp and string reversal.
+
+Functions and concepts used:
+- strlen(): Returns the length of a string.
+- strcpy(): Copies one string into another.
+- strcat(): Appends one string to another.
+- strcmp(): Compares two strings.
+- reverseString(): User-defined function that reverses a string in place.
+- switch-case and do-while: Implement the menu.
+
+Working: The program reads two strings and repeatedly displays a menu. The selected string operation is performed and its result is printed. A custom reverseString() function is used because strrev() is not part of the standard C library.

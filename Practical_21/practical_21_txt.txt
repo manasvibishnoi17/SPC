@@ -1,0 +1,12 @@
+Practical 21: Storage classes: auto, static, register and extern
+
+Aim: To experiment with auto, static, register and extern storage classes in C.
+
+Functions and concepts used:
+- auto: Default storage class for a local variable.
+- static: Retains a local variable's value between function calls.
+- register: Requests register storage; the compiler may ignore the request.
+- extern: Declares a variable defined elsewhere.
+- demonstrate(): Shows the behaviour across repeated calls.
+
+Working: demonstrate() is called three times. The auto and register variables are initialized again on each call, while staticValue retains its incremented value. sharedValue is defined outside main() and referred to with extern.

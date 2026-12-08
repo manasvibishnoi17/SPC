@@ -1,0 +1,11 @@
+Practical 13: Count digits and print reverse of a number
+
+Aim: To count the digits in an integer and print its reverse.
+
+Functions and concepts used:
+- while loop: Processes digits until the number becomes zero.
+- % 10: Extracts the last digit.
+- / 10: Removes the last digit.
+- long long: Stores a wider integer range.
+
+Working: Each loop iteration increments the digit count, appends the last digit to reverse and removes that digit from the temporary number. A negative sign is not included in the reversed digits.

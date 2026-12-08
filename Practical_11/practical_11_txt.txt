@@ -1,0 +1,10 @@
+Practical 11: Sum of first n natural numbers using while loop
+
+Aim: To calculate and print the sum of the first n natural numbers using a while loop.
+
+Functions and concepts used:
+- while loop: Repeats while its condition is true.
+- Accumulator variable sum: Stores the running total.
+- scanf() and printf(): Input and output.
+
+Working: Starting from 1, the loop adds each integer to sum and increments i until i becomes greater than n.

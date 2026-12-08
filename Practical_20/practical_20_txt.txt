@@ -1,0 +1,11 @@
+Practical 20: User-defined functions: factorial, prime check and swapping
+
+Aim: To create user-defined functions for calculating factorial, checking whether a number is prime, and swapping two numbers.
+
+Functions used:
+- factorial(int n): Returns n! using a loop.
+- isPrime(int n): Returns whether n is prime.
+- swap(int *a, int *b): Swaps two integers using pointers.
+- main(): Accepts input and calls the functions.
+
+Working: The program calculates factorial for values from 0 to 20, checks primality, then swaps two entered integers by passing their addresses to swap().

@@ -1,0 +1,11 @@
+Practical 29: Employee information using array of structures and array within structure
+
+Aim: To store information of five employees using an array of structures and an array within each structure.
+
+Functions and concepts used:
+- struct Employee: Groups employee ID, name and salary data.
+- Array of structures: Stores five employee records.
+- Array inside structure: salaries[3] stores three monthly salary values per employee.
+- Nested loops: Read and display the salary arrays.
+
+Working: The program accepts each employee's ID, name and three salary values, then displays the records and calculates each employee's total of the three entered salaries. The three-month salary array is used as an illustrative internal array because the syllabus does not specify its exact fields.

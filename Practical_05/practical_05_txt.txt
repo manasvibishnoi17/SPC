@@ -1,0 +1,12 @@
+Practical 05: Variables, data types, constants, naming and scope
+
+Aim: To declare variables of int, float and char types, use constants, assign values and print them while observing naming conventions and scope.
+
+Functions and concepts used:
+- int, float, char: Basic data types.
+- const: Declares a read-only variable.
+- #define: Creates a symbolic macro constant.
+- Global variable: Declared outside functions.
+- Local variable: Declared inside main().
+
+Working: Values are assigned to variables and constants and displayed. globalValue has file scope, while localValue and the other variables declared in main() have block scope.

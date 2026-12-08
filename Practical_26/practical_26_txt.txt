@@ -1,0 +1,10 @@
+Practical 26: Student details using structure and array of structures
+
+Aim: To implement a structure for student details, store multiple students in an array of structures and display their information.
+
+Functions and concepts used:
+- struct Student: Groups name, roll number and marks.
+- Array of structures: Stores multiple student records.
+- scanf() and printf(): Input and output.
+
+Working: The program accepts the number of students, reads each student's fields into an array element and then displays all records.

@@ -1,0 +1,11 @@
+Practical 28: Add two complex numbers using structures
+
+Aim: To add two complex numbers using the concept of structures in C.
+
+Functions and concepts used:
+- struct Complex: Stores real and imaginary parts.
+- Structure variables: c1, c2 and sum.
+- Arithmetic operators: Add corresponding components.
+- printf(): Displays the result.
+
+Working: The real parts are added together, and the imaginary parts are added together. The result is printed in a + bi form.

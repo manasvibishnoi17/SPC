@@ -1,0 +1,12 @@
+Practical 03: Macros and preprocessor directives
+
+Aim: To demonstrate macros and preprocessor directives using #define to create constants and a function-like macro.
+
+Functions and concepts used:
+- #include: Includes a header file.
+- #define PI: Defines a symbolic constant.
+- #define SQUARE(x): Defines a function-like macro.
+- scanf(): Reads the radius.
+- printf(): Displays calculated results.
+
+Working: The preprocessor replaces PI and SQUARE(radius) before compilation. The program accepts a radius and calculates the circle's area and the square of the radius.

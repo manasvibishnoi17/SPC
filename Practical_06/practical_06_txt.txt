@@ -1,0 +1,11 @@
+Practical 06: Data types, type modifiers, sizeof and arithmetic
+
+Aim: To demonstrate different data types and type modifiers, print their sizes using sizeof(), and perform sample arithmetic operations.
+
+Functions and concepts used:
+- sizeof(): Returns the size in bytes of a type or object.
+- short, long, unsigned: Type modifiers.
+- printf(): Displays sizes and arithmetic results.
+- Arithmetic operators: +, -, *, / and %.
+
+Working: The program declares several data types and modifiers, displays their sizes, and performs arithmetic on two integers. Exact sizes can vary by compiler and system.

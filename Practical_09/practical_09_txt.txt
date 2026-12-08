@@ -1,0 +1,16 @@
+Practical 09: Evaluate the given mathematical equations
+
+Aim: To write a program to evaluate the four equations printed in the syllabus.
+
+Equations used (interpreting the printed notation):
+1. V = u + at
+2. S = ut + (1/2)at²
+3. T = 2a + √b + 9c
+4. H = √(b² + p²)
+
+Functions and concepts used:
+- scanf() and printf(): Input and output.
+- sqrt(): Calculates square root; declared in math.h.
+- Arithmetic operators: + and *.
+
+Working: The program accepts u, a, t, b, c and p, evaluates each expression and displays V, S, T and H. Link the math library if required by the compiler (for GCC, use -lm). The third and fourth expressions are read from the low-resolution syllabus image as shown above; verify their symbols with the original PDF if exact notation is required.

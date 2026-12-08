@@ -1,0 +1,10 @@
+Practical 25: Find the transpose of a matrix using arrays
+
+Aim: To find the transpose of a matrix using the array concept.
+
+Functions and concepts used:
+- Two-dimensional array: Stores matrix elements.
+- Nested loops: Read and display matrix elements.
+- Transpose: Interchanges row and column positions.
+
+Working: The program reads an r × c matrix. It prints the element at a[i][j] in the transposed position by iterating columns first and rows second. The resulting matrix has c rows and r columns.

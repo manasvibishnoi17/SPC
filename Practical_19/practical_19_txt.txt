@@ -1,0 +1,10 @@
+Practical 19: Display prime numbers between intervals using a function
+
+Aim: To display all prime numbers between two intervals using a user-defined function.
+
+Functions and concepts used:
+- isPrime(): Returns 1 if a number is prime, otherwise 0.
+- for loop: Checks divisors and scans the interval.
+- Function call: main() calls isPrime() for each number.
+
+Working: A number below 2 is not prime. The function checks possible divisors up to the square root of the number. The main function prints each number for which isPrime() returns true.

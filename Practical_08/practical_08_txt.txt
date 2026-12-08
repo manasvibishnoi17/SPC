@@ -1,0 +1,10 @@
+Practical 08: Ternary operator and type casting
+
+Aim: To find the maximum of three numbers using the ternary operator and demonstrate type casting between int, float and char.
+
+Functions and concepts used:
+- Conditional/ternary operator ?: Selects a value based on a condition.
+- Type casting: Converts a value explicitly to another type.
+- scanf() and printf(): Input and output.
+
+Working: Nested ternary expressions determine the largest of three integers. The program then converts a float to int, an int to float and a character to its integer character code.

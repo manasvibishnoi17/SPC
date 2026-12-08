@@ -1,0 +1,13 @@
+Practical 07: Arithmetic, relational, logical, assignment, increment and bitwise operators
+
+Aim: To perform arithmetic, relational, logical, assignment, increment/decrement and bitwise operations and display their results.
+
+Functions and concepts used:
+- Arithmetic: +, -, *, /, %.
+- Relational: >, <, ==, !=.
+- Logical: &&, ||, !.
+- Assignment: = and +=.
+- Increment: ++ (pre- and post-increment).
+- Bitwise: &, |, ^, << and >>.
+
+Working: The program initializes integer values, evaluates each operator group and prints the results. Relational and logical expressions produce 1 for true and 0 for false.

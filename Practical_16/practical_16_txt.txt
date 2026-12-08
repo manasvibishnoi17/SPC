@@ -1,0 +1,13 @@
+Practical 16: Print star patterns
+
+Aim: To print the two star patterns shown in the syllabus using nested loops.
+
+Functions and concepts used:
+- Nested for loops: Outer loop controls rows; inner loops control spaces and stars.
+- printf(): Prints stars, spaces and line breaks.
+
+Working:
+- Pattern (a): Prints an increasing left-aligned triangle.
+- Pattern (b): Prints an increasing right-aligned triangle by printing leading spaces before stars.
+
+The number of rows is entered by the user. The second pattern is interpreted from the partially visible syllabus image as a right-aligned triangle.

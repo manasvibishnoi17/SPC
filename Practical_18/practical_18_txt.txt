@@ -1,0 +1,12 @@
+Practical 18: Fibonacci first 10 terms, sum of even numbers and loop control
+
+Aim: To perform the three tasks listed in the syllabus: print the first 10 Fibonacci numbers, calculate the sum of even numbers up to N, and demonstrate break, continue and goto.
+
+Functions and concepts used:
+- for loop: Generates terms and sums.
+- switch-case: Selects one of the three tasks.
+- break: Terminates a loop or switch.
+- continue: Skips the current iteration.
+- goto: Transfers control to a labelled statement.
+
+Working: Choose an option from the menu. Option 1 prints ten Fibonacci terms. Option 2 adds even integers from 2 through N. Option 3 demonstrates the three loop-control statements. Use goto sparingly in real programs.

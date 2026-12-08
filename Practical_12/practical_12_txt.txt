@@ -1,0 +1,10 @@
+Practical 12: Check whether a number is Armstrong using for loop
+
+Aim: To check whether a number is an Armstrong number using for loops.
+
+Functions and concepts used:
+- for loop: Counts digits and processes each digit.
+- pow(): Raises each digit to the number of digits.
+- % and /: Extract and remove the last digit.
+
+Working: The program counts the digits, raises each digit to that count, adds the powers and compares the sum with the original number. For example, 153 = 1³ + 5³ + 3³. Compile with the math library if needed (GCC: -lm).

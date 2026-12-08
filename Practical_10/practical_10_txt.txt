@@ -1,0 +1,10 @@
+Practical 10: Student grade using if-else ladder and switch-case remarks
+
+Aim: To calculate a student's grade using an if-else-if ladder and display the corresponding remark using switch-case.
+
+Functions and concepts used:
+- if, else if, else: Selects a grade based on marks.
+- switch, case, break, default: Selects a remark.
+- scanf() and printf(): Input and output.
+
+Working: The program validates marks from 0 to 100, assigns a grade using the selected ranges (A: 90+, B: 80–89, C: 70–79, D: 60–69, F: below 60), then uses switch-case to print a remark. These grade ranges are illustrative because the syllabus does not specify ranges.
